@@ -1,0 +1,43 @@
+@page
+@model ProiectMediiRestaurant.Pages.Orders.EditModel
+
+@{
+    ViewData["Title"] = "Edit Order";
+}
+
+<h1>Edit Order</h1>
+<hr />
+<div class="row">
+    <div class="col-md-6">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="Order.ID" />
+            
+            <div class="form-group mb-3">
+                <label class="control-label fw-bold">Product (Locked):</label>
+                <input type="text" class="form-control bg-light" value="@Model.Order.MenuItem.Name" disabled />
+                <input type="hidden" asp-for="Order.MenuItemID" />
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Order.OrderQuantity" class="control-label fw-bold text-success">Quantity:</label>
+                <input asp-for="Order.OrderQuantity" class="form-control border-success" min="1" />
+                <span asp-validation-for="Order.OrderQuantity" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Order.OrderDate" class="control-label text-muted"></label>
+                <input asp-for="Order.OrderDate" class="form-control" readonly />
+            </div>
+
+            <div class="form-group mt-3 d-flex gap-2">
+                <input type="submit" value="Save Changes" class="btn btn-primary" />
+                <a asp-page="./Index" class="btn btn-secondary">Back to List</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

@@ -1,0 +1,69 @@
+@page
+@model ProiectMediiRestaurant.Pages.Recipes.IndexModel
+
+@{
+    ViewData["Title"] = "Recipes";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h1>Index Recipes</h1>
+    <a asp-page="Create" class="btn btn-primary">Create New Recipe</a>
+</div>
+
+<table class="table table-bordered table-hover">
+    <thead class="table-light">
+        <tr>
+            <th style="width: 30%">Product</th>
+            <th style="width: 50%">Ingredients</th>
+            <th style="width: 20%">Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var group in Model.Recipe.GroupBy(x => x.MenuItem))
+        {
+            <tr>
+                <td class="align-middle">
+                    <h5 class="text-primary">@group.Key.Name</h5>
+                    @if (!string.IsNullOrEmpty(group.Key.Description))
+                    {
+                        <small class="text-muted">@group.Key.Description</small>
+                    }
+                </td>
+                <td>
+                    <ul class="list-group list-group-flush">
+                        @foreach (var item in group)
+                        {
+                            <li class="list-group-item d-flex justify-content-between align-items-center p-1 border-0">
+                                <span>
+                                    <strong>@item.Ingredient.Name</strong>: 
+                                    @item.QuantityRequired @item.Ingredient.Unit
+                                </span>
+                                <span class="btn-group btn-group-sm">
+                                    <a asp-page="./Edit" asp-route-id="@item.ID" class="btn btn-outline-warning btn-sm" style="font-size: 0.7rem;">Edit</a>
+                                    <a asp-page="./Delete" asp-route-id="@item.ID" class="btn btn-outline-danger btn-sm" style="font-size: 0.7rem;">Delete</a>
+                                </span>
+                            </li>
+                        }
+                    </ul>
+                </td>
+                <td class="align-middle text-center">
+                    @if (group.Count() < Model.TotalIngredientsCount)
+                    {
+                        <a asp-page="./Create" asp-route-selectedMenuItemId="@group.Key.ID" class="btn btn-sm btn-success">
+                            + Add Ingredient
+                        </a>
+                    }
+                    else
+                    {
+                        <button class="btn btn-sm btn-secondary" disabled title="All available ingredients have already been added.">
+                            Full Recipe
+                        </button>
+                    }
+                    <a asp-page="./DeleteWholeRecipe" asp-route-menuItemId="@group.Key.ID" class="btn btn-sm btn-outline-danger w-100">
+                        Delete the whole recipe
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

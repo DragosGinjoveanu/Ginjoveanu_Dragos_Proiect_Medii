@@ -1,0 +1,24 @@
+@page
+@model ProiectMediiRestaurant.Pages.Recipes.DeleteWholeRecipeModel
+
+@{
+    ViewData["Title"] = "Delete the whole recipe";
+}
+
+<h1>Delete recipe</h1>
+
+<h3>Are you sure you want to delete ALL ingredients for this product?</h3>
+<div>
+    <h4>Produs: @Model.MenuItem.Name</h4>
+    <hr />
+    <div class="alert alert-danger">
+        <strong>Be careful!</strong> This action will clear the ingredients list for <strong>@Model.MenuItem.Name</strong>. 
+        The product will remain on the menu, but will no longer have a defined recipe.
+    </div>
+    
+    <form method="post">
+        <input type="hidden" name="menuItemId" value="@Model.MenuItem.ID" />
+        <input type="submit" value="Delete the whole recipe" class="btn btn-danger" /> |
+        <a asp-page="./Index" class="btn btn-primary">Back to list</a>
+    </form>
+</div>

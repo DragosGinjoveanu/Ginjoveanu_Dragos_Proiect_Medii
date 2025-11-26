@@ -1,0 +1,115 @@
+@page
+@model ProiectMediiRestaurant.Pages.Recipes.CreateModel
+
+@{
+    ViewData["Title"] = "Add recipe";
+}
+
+@if (Model.IngredientList.Count > 0 || Model.Recipe.MenuItemID != 0)
+{
+    <h4>Select the product and necessary ingredients</h4>
+}
+else
+{
+    <div class="alert alert-success">
+        <h4>All the products on the menu already have defined recipes!</h4>
+        <p>Use button <strong>"+ Add ingredient"</strong> from the main page if you want to complete an existing recipe.</p>
+        <a asp-page="Index" class="btn btn-primary">Back to Recipes</a>
+    </div>
+}
+
+@if (Model.IngredientList.Count > 0) 
+{
+    <hr />
+    <div class="row">
+        <div class="col-md-10">
+            <form method="post">
+                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                <div class="form-group mb-4 p-3 border rounded bg-light">
+                    <label class="control-label fw-bold h5">Product:</label>
+                    
+                    @if (Model.Recipe.MenuItemID != 0)
+                    {
+                        <select asp-for="Recipe.MenuItemID" class="form-control form-select-lg" asp-items="ViewBag.MenuItemID" disabled></select>
+                        <input type="hidden" asp-for="Recipe.MenuItemID" />
+                    }
+                    else
+                    {
+                        <select asp-for="Recipe.MenuItemID" class="form-control form-select-lg" asp-items="ViewBag.MenuItemID">
+                            <option value="">Select a product</option>
+                        </select>
+                        
+                        @if (ViewBag.MenuItemID == null || !((IEnumerable<SelectListItem>)ViewBag.MenuItemID).Any())
+                        {
+                            <span class="text-muted">There are no products without recipes.</span>
+                        }
+                    }
+                </div>
+
+                @if (Model.Recipe.MenuItemID != 0 && Model.IngredientList.Count == 0)
+                {
+                     <div class="alert alert-warning mt-3">
+                         All available ingredients are already added to this product!
+                    </div>
+                     <div class="form-group mt-3">
+                        <a asp-page="Index" class="btn btn-secondary btn-lg">Back to list</a>
+                    </div>
+                }
+                else if (Model.IngredientList.Count > 0)
+                {
+                    <h5 class="mt-4">Select the ingredients:</h5>
+                    <table class="table table-hover">
+                        <thead class="table-dark">
+                            <tr>
+                                <th style="width: 50px;">Select</th>
+                                <th>Ingredient</th>
+                                <th>Quantity Required</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @for (int i = 0; i < Model.IngredientList.Count; i++)
+                            {
+                                <tr>
+                                    <td>
+                                        <input type="hidden" asp-for="@Model.IngredientList[i].IngredientID" />
+                                        <input type="hidden" asp-for="@Model.IngredientList[i].Name" />
+                                        <input class="form-check-input" type="checkbox" asp-for="@Model.IngredientList[i].IsSelected" />
+                                    </td>
+                                    <td>
+                                        <label class="form-check-label font-weight-bold">
+                                            @Model.IngredientList[i].Name
+                                        </label>
+                                    </td>
+                                    <td>
+                                        <div class="input-group input-group-sm">
+                                            <input type="number" step="0.01" 
+                                                   asp-for="@Model.IngredientList[i].QuantityRequired" 
+                                                   class="form-control" 
+                                                   placeholder="0" />
+               
+                                            <span class="input-group-text bg-light">
+                                                @Model.IngredientList[i].Unit
+                                            </span>
+                                        </div>
+    
+                                        <input type="hidden" asp-for="@Model.IngredientList[i].Unit" />
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+
+                    <div class="form-group mt-3">
+                        <input type="submit" value="Save recipe" class="btn btn-success btn-lg" />
+                        <a asp-page="Index" class="btn btn-primary btn-lg">Back to list</a>
+                    </div>
+                }
+            </form>
+        </div>
+    </div>
+}
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

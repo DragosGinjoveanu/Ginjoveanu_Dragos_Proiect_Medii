@@ -1,0 +1,57 @@
+@page
+@model ProiectMediiRestaurant.Pages.Suppliers.IndexModel
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<a asp-page="Create" class="btn btn-sm btn-success">
+    Create new
+</a>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Supplier[0].SupplierName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Supplier[0].PhoneNumber)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Supplier[0].Address)
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model.Supplier) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.SupplierName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.PhoneNumber)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Address)
+            </td>
+            <td>
+                <div class="d-flex gap-2">
+                    <a asp-page="./Edit" asp-route-id="@item.ID" class="btn btn-sm btn-primary">
+                        Edit
+                    </a>
+
+                    <a asp-page="./Details" asp-route-id="@item.ID" class="btn btn-sm btn-secondary">
+                        Details
+                    </a>
+
+                    <a asp-page="./Delete" asp-route-id="@item.ID" class="btn btn-sm btn-danger">
+                        Delete
+                    </a>
+                </div>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

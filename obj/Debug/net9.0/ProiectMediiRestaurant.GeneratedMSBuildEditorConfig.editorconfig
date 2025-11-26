@@ -1,0 +1,161 @@
+is_global = true
+build_property.TargetFramework = net9.0
+build_property.TargetFramework = net9.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = ProiectMediiRestaurant
+build_property.RootNamespace = ProiectMediiRestaurant
+build_property.ProjectDir = /Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = /Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[/Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/Pages/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvRXJyb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/Pages/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/Pages/Ingredients/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvSW5ncmVkaWVudHMvQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/Pages/Ingredients/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvSW5ncmVkaWVudHMvRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/Pages/Ingredients/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvSW5ncmVkaWVudHMvRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/Pages/Ingredients/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvSW5ncmVkaWVudHMvRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/Pages/Ingredients/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvSW5ncmVkaWVudHMvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/Pages/MenuItems/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvTWVudUl0ZW1zL0NyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/Pages/MenuItems/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvTWVudUl0ZW1zL0RlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/Pages/MenuItems/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvTWVudUl0ZW1zL0RldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/Pages/MenuItems/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvTWVudUl0ZW1zL0VkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/Pages/MenuItems/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvTWVudUl0ZW1zL0luZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/Pages/Orders/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvT3JkZXJzL0NyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/Pages/Orders/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvT3JkZXJzL0RlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/Pages/Orders/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvT3JkZXJzL0RldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/Pages/Orders/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvT3JkZXJzL0VkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/Pages/Orders/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvT3JkZXJzL0luZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/Pages/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvUHJpdmFjeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/Pages/Recipes/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvUmVjaXBlcy9DcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/Pages/Recipes/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvUmVjaXBlcy9EZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/Pages/Recipes/DeleteWholeRecipe.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvUmVjaXBlcy9EZWxldGVXaG9sZVJlY2lwZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/Pages/Recipes/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvUmVjaXBlcy9EZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/Pages/Recipes/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvUmVjaXBlcy9FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/Pages/Recipes/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvUmVjaXBlcy9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/Pages/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvU2hhcmVkL19WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/Pages/Suppliers/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvU3VwcGxpZXJzL0NyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/Pages/Suppliers/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvU3VwcGxpZXJzL0RlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/Pages/Suppliers/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvU3VwcGxpZXJzL0RldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/Pages/Suppliers/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvU3VwcGxpZXJzL0VkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/Pages/Suppliers/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvU3VwcGxpZXJzL0luZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dragosginjoveanu/RiderProjects/ProiectMediiRestaurant/Pages/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvU2hhcmVkL19MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-abn817buub

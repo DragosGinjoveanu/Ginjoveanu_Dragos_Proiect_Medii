@@ -1,0 +1,64 @@
+@page
+@model ProiectMediiRestaurant.Pages.MenuItems.IndexModel
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<a asp-page="Create" class="btn btn-sm btn-success">
+    Create new
+</a>
+<table class="table table-bordered table-hover">
+    <thead>
+    <tr>
+        <th>@Html.DisplayNameFor(model => model.MenuItem[0].Name)</th>
+        <th>@Html.DisplayNameFor(model => model.MenuItem[0].Price)</th>
+        <th>@Html.DisplayNameFor(model => model.MenuItem[0].Description)</th>
+        <th>Actions</th> 
+    </tr>
+    </thead>
+    <tbody>
+    @foreach (var item in Model.MenuItem) {
+        <tr>
+            <td class="font-weight-bold">
+                @Html.DisplayFor(modelItem => item.Name)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Price) RON
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Description)
+            </td>
+            <td>
+                @if (item.Recipes != null && item.Recipes.Any())
+                {
+                    <a asp-page="/Recipes/Index" asp-route-menuItemId="@item.ID" class="btn btn-sm btn-info">
+                        See recipe
+                    </a>
+                }
+                else
+                {
+                    <a asp-page="/Recipes/Create" asp-route-selectedMenuItemId="@item.ID" class="btn btn-sm btn-warning">
+                        Create recipe
+                    </a>
+                }
+
+                <span class="text-muted">|</span>
+                <a asp-page="./Edit" asp-route-id="@item.ID" class="btn btn-sm btn-primary">
+                    Edit
+                </a>
+
+                <a asp-page="./Details" asp-route-id="@item.ID" class="btn btn-sm btn-secondary">
+                    Details
+                </a>
+
+                <a asp-page="./Delete" asp-route-id="@item.ID" class="btn btn-sm btn-danger">
+                    Delete
+                </a>
+            </td>
+        </tr>
+    }
+    </tbody>
+</table>

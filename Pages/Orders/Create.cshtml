@@ -1,0 +1,45 @@
+@page
+@model ProiectMediiRestaurant.Pages.Orders.CreateModel
+
+@{
+    ViewData["Title"] = "Create Order";
+}
+
+<h1>Create Order</h1>
+<h4>Stock will be automatically deducted</h4>
+<hr />
+
+<div class="row">
+    <div class="col-md-6">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger alert alert-warning"></div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Order.MenuItemID" class="control-label fw-bold">Select Product:</label>
+                <select asp-for="Order.MenuItemID" class ="form-control form-select-lg" asp-items="ViewBag.MenuItemID">
+                    <option value="">Select</option>
+                </select>
+            </div>gi
+
+            <div class="form-group mb-3">
+                <label asp-for="Order.OrderQuantity" class="control-label fw-bold"></label>
+                <input asp-for="Order.OrderQuantity" class="form-control" min="1" max="1000" />
+                <span asp-validation-for="Order.OrderQuantity" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label class="control-label text-muted">Order Date:</label>
+                <input type="text" class="form-control" value="@DateTime.Now.ToString("g")" disabled />
+            </div>
+
+            <div class="form-group mt-4 d-flex gap-2">
+                <input type="submit" value="Place Order" class="btn btn-success btn-lg" />
+                <a asp-page="Index" class="btn btn-secondary btn-lg">Back to List</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}
